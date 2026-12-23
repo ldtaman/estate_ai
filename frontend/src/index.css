@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #4f46e5;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #e2dfff;
+  --color-on-primary-container: #1d00a5;
+  --color-secondary: #0f172a;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #eef0ff;
+  --color-on-secondary-container: #131b2e;
+  --color-surface: #f8fafc;
+  --color-surface-container: #ffffff;
+  --color-surface-container-low: #f1f5f9;
+  --color-surface-container-high: #e2e8f0;
+  --color-on-surface: #0f172a;
+  --color-on-surface-variant: #64748b;
+  --color-outline: #cbd5e1;
+  --color-outline-variant: #e2e8f0;
+  --color-success: #006e2d;
+  --color-on-success: #ffffff;
+  --color-success-container: #dcfce7;
+  --color-on-success-container: #003914;
+  --color-warning: #904d00;
+  --color-on-warning: #ffffff;
+  --color-warning-container: #fef3c7;
+  --color-on-warning-container: #4d2600;
+  --color-danger: #ba1a1a;
+  --color-on-danger: #ffffff;
+  --color-danger-container: #fee2e2;
+  --color-on-danger-container: #690005;
+  --color-info: #1d4ed8;
+  --color-on-info: #ffffff;
+  --color-info-container: #dbeafe;
+  --color-on-info-container: #1e3a8a;
+  --color-inbound: #6d28d9;
+  --color-on-inbound: #ffffff;
+  --color-inbound-container: #ede9fe;
+  --color-on-inbound-container: #3f008e;
+
+  --font-display: "Libre Franklin", sans-serif;
+  --font-headline: "Libre Franklin", sans-serif;
+  --font-title: "Libre Franklin", sans-serif;
+  --font-body: "Source Sans 3", sans-serif;
+  --font-label: "Source Sans 3", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  --radius-sm: 6px;
+  --radius-DEFAULT: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+}

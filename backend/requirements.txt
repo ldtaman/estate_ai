@@ -1,0 +1,28 @@
+# Web & ASGI Server
+fastapi>=0.168.1
+uvicorn[standard]>=0.58.0
+python-multipart>=0.0.20
+
+# Database & Migrations
+sqlalchemy>=2.1.10
+alembic>=1.20.1
+psycopg[binary]>=3.3.10
+
+# Config & Validation
+pydantic>=2.12.0
+pydantic-settings>=2.16.4
+email-validator>=2.2.0
+phonenumbers>=9.0.40
+
+# Auth & Security
+pyjwt>=2.15.1
+bcrypt>=4.1.0
+cryptography>=51.0.1
+
+# HTTP Client & Google Calendar Integration
+httpx>=0.29.0
+google-api-python-client>=2.160.0
+google-auth-oauthlib>=1.2.1
+
+# Testing
+pytest>=8.3.0
